@@ -8,6 +8,7 @@ const CATEGORIES = [
   { id: "tonyat", label: "Tonyat", sizeLabel: "Taille", sizes: ["S", "M", "L", "XL", "XXL"] },
   { id: "godasat", label: "Godasat", sizeLabel: "Pointure", sizes: ["40", "41", "42", "43", "44", "45"] },
   { id: "survets", label: "Survets", sizeLabel: "Taille", sizes: ["S", "M", "L", "XL", "XXL"] },
+  { id: "accessoires", label: "Accessoires Foot", sizeLabel: "Option", sizes: ["Standard"] },
 ];
 
 // Catégories issues de la chaîne fournisseur Jemla sport (vêtements de sport en gros :
@@ -18,6 +19,11 @@ const PRODUCTS = [
   { id: "godasat-running", cat: "godasat", name: "Godasat Running", desc: "Chaussures de running, pointures 40 à 45. Modèles confirmés sur WhatsApp.", price: null, photo: null },
   { id: "godasat-foot", cat: "godasat", name: "Godasat Football", desc: "Chaussures de football, pointures 40 à 45. Modèles confirmés sur WhatsApp.", price: null, photo: null },
   { id: "survets-ensemble", cat: "survets", name: "Survets Ensemble Complet", desc: "Ensembles survêtement complets, tailles S à XXL. Modèles confirmés sur WhatsApp.", price: null, photo: null },
+  { id: "ballons", cat: "accessoires", name: "Ballons de Football", desc: "Ballons de football. Modèles, tailles et prix confirmés sur WhatsApp.", price: null, photo: null },
+  { id: "gants-gardien", cat: "accessoires", name: "Gants de Gardien", desc: "Gants de gardien de but. Modèles et tailles confirmés sur WhatsApp.", price: null, photo: null },
+  { id: "chaussettes-foot", cat: "accessoires", name: "Chaussettes de Football", desc: "Chaussettes de football. Couleurs et tailles confirmées sur WhatsApp.", price: null, photo: null },
+  { id: "protections", cat: "accessoires", name: "Protège-tibias", desc: "Protège-tibias football. Modèles et tailles confirmés sur WhatsApp.", price: null, photo: null },
+  { id: "sacs-sport", cat: "accessoires", name: "Sacs de Sport", desc: "Sacs de sport et sacs à dos. Modèles confirmés sur WhatsApp.", price: null, photo: null },
   { id: "survets-training", cat: "survets", name: "Survets Training", desc: "Survêtements d'entraînement, tailles S à XXL. Modèles confirmés sur WhatsApp.", price: null, photo: null },
 ];
 
